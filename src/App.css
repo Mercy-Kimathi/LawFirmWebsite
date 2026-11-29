@@ -1,11 +1,26 @@
+:root{
+  --primary-color: #14141A;
+  --accent-color: #E8E6E1 ;
+  --background-color: #9A978F ;
+  --text-color: #C9A227;
+
+  --font-main: "Poppins" sans-serif ;
+
+  --section-padding: 80px;
+  --container-width: 1200px;
+
+}
+
 body{
   margin: 0;
   font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  overflow-x: hidden;
 }
-.hero{
-  height: 110vh;
+.intro{
+  height: 70vh;
   width: 100%;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/background.jpg');
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/background.jpg') ;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -13,30 +28,95 @@ body{
   padding: 20px;
 
 }
-.hero h1{
+.intro h1{
   color: white;
   font-size: 3em;
   line-height: 1.2;
 }
-.hero button{
-  height: 80px;
-  width:240px;
-  border-radius: 10px;
-  margin-top: 20px;
-  font-size: 24px;
+.intro p{
+  color: aliceblue;
 }
-
+.intro button {
+  width: 170px;
+  height: 40px;
+  font-size: 1.0em;
+  color: gold;
+  border-radius: 10px;
+  background: rgb(74, 70, 70);
+  border-color: goldenrod;
+}
 .inside{
-  padding: 20px;
+  color: whitesmoke;
+  background: linear-gradient(rgb(66, 64, 118));
+  height: 80vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center ;
+  gap: 50px;
+  padding: 80px ;
+  
+}
+.init{
+  display: flex;
+  flex-direction: column;
+}
+.inside h2{
+  font-size: 2.5em;
+}
+.inside p{
+  padding: 10px;
+  color: black;
+  font-size: 1.2em;
+  
+}
+.inside img{
+  width: 700px;
+  height: 500px;
+  border-radius: 20px;
+  object-fit: cover;
+  margin-left: 40px;
+  justify-content: flex-end;
+
+}
+.highlights{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 30px;
+}
+.card{
+ width: 100px;
+  height: 100px;
+  background-color: #C9A227;
+  color: #14141A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+}
+.About{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-content: center;
   gap: 20px;
-  color: white;
+  flex: 1;
+  margin: 20px;
+}
+.About h2{
+  font-family:'Times New Roman', Times, serif ;
+  font-size: 2.6em;
+}
+.whyus{
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 }
-.inside img{
-  width: 100%;
-  max-width: 800px;
-  border-radius: 10px;
+.Help{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  align-items: center;
 }
