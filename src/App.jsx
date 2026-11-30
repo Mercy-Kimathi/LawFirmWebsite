@@ -4,6 +4,7 @@ import gsap from 'gsap';
 import { UserRoundGroup,Scale,Landmark,Gavel,BriefcaseBusiness,Handshake } from "lucide-react";
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { motion } from 'motion/react';
+import Background from "./components/background";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -64,7 +65,9 @@ function  App(){
   return(
     <div>
     <div className="hero">
+      
      <section className="intro">
+      <Background />
       <motion.h1
       initial={{opacity:0, y:40}}
       animate={{opacity:1,y:0}}
@@ -142,16 +145,25 @@ function  App(){
           We are a team of dedicated legal professionals ready to help you with your legal needs. We listen, understand and work hard to solve your legal problems.
         </p>
         </div>
-      <section className="Our Services">
+      <section className="OurServices">
         <h2>How Can We Help You?</h2>
-        <h4></h4>
-        <h4> <UserRoundGroup size={24} color="brown"/>  Family Matters- Divorce, Child Custody and Inheritance</h4>
-        <h4> <Landmark size={24} color="brown" />  Land Matters - Land ownership, buying and selling of property</h4>
-        <h4> 
-          <Handshake size={24} color="brown" />  Business Law- Business Agreements and legal advice</h4>
-        <h4> <Gavel size={24} color="brown" />  Court cases - We represent you in court</h4>
-        <h4> <BriefcaseBusiness size={24} color="brown"/>  Employment Issues - Help with workplace problems</h4>
-        <h4><Scale size={24} color="brown" />  Civil Disputes - We help when people disagree over legal matters</h4>
+            <div className="card2">
+              <h4> <UserRoundGroup size={24} color="brown" />  Family Matters- Divorce, Child Custody and Inheritance</h4>
+              </div>
+        <div className="card2"> 
+          <h4> <Landmark size={24} color="brown" />  Land Matters - Land ownership, buying and selling of property</h4>
+          </div>
+            <div className="card2">
+              <h4><Handshake size={24} color="brown" />  Business Law- Business Agreements and legal advice</h4>
+              </div>
+            <div className="card2">
+              <h4> <Gavel size={24} color="brown" />  Court cases - We represent you in court</h4></div>
+            <div className="card2">
+              <h4> <BriefcaseBusiness size={24} color="brown" />  Employment Issues - Help with workplace problems</h4>
+            </div>
+            <div className="card2">
+              <h4><Scale size={24} color="brown" />  Civil Disputes - We help when people disagree over legal matters</h4>
+            </div>
       </section>
         </section>
       <section className="whyus">
