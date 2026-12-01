@@ -1,155 +1,124 @@
 :root{
-  --primary-color: #14141A;
-  --accent-color: #E8E6E1 ;
-  --background-color: #9A978F ;
-  --text-color: #C9A227;
+  --blue-900: #1e3a8a;
+  --blue-600: #2563eb;
+  --blue-100: #dbeafe ;
+  --blue-50: #eff6ff ;
+  --text-color: #1f2937 ;
+  --white: #ffffff ;
 
-  --font-main: "Poppins" sans-serif ;
-
-  --section-padding: 80px;
-  --container-width: 1200px;
-
+}
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body{
-  margin: 0;
-  font-family: Arial, sans-serif;
-  box-sizing: border-box;
+  font-family: system-ui, -apple-system,"Segoe UI", Robotto, sans-serif;
+  color: var(--text-color);
+  background: #1f2937;
+  line-height: 1.6;
   overflow-x: hidden;
 }
+a{
+  text-decoration: none;
+  color: inherit; 
+  display: inline-block;
+  justify-content: space-between;
+}
+
 .intro{
-  height: 70vh;
-  width: 100%;
+  position: sticky;
+  top: 0;
+  height: 8rem;
+  z-index: 100;
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
-  padding-top: 150px;
-  padding: 20px;
+  padding: 1rem 8%;
+  background: var(--blue-900);
+}
+
+.intro-title{
+  font-size: 2rem;
+  margin-left: 1.5rem;
+  min-width: 0;
+}
+.intro-nav{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--white)
 
 }
-.intro h1{
-  color: white;
-  font-size: 3em;
-  line-height: 1.2;
-}
-.intro p{
-  color: aliceblue;
-}
-.intro button {
-  width: 170px;
-  height: 40px;
-  font-size: 1.0em;
-  color: gold;
-  border-radius: 10px;
-  background: rgb(74, 70, 70);
-  border-color: goldenrod;
-}
-.inside{
-  color: whitesmoke;
-  background: linear-gradient(rgb(66, 64, 118));
-  height: 80vh;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center ;
-  gap: 50px;
-  padding: 80px ;
-  
-}
-.init{
+.herro{
   display: flex;
   flex-direction: column;
-}
-.inside h2{
-  font-size: 2.5em;
-}
-.inside p{
-  padding: 10px;
-  color: black;
-  font-size: 1.2em;
-  
-}
-.inside img{
-  width: 700px;
-  height: 500px;
-  border-radius: 20px;
-  object-fit: cover;
-  margin-left: 40px;
-  justify-content: flex-end;
-
-}
-.highlights{
-  display: flex;
-  justify-content: center;
-  margin-top: 30px;
-  gap: 30px;
-}
-.card{
- width: 100px;
-  height: 100px;
-  background-color: #C9A227;
-  color: #14141A;
-  display: flex;
+  background: linear-gradient(135deg, var(--blue-900), var(--blue-600));
+  height: 24rem;
+  color: var(--white);
   align-items: center;
   justify-content: center;
-  border-radius: 15px;
 }
-.About{
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  justify-content: center;
-  gap: 20px;
-  flex: 1;
-  padding: 0;
+.herro h2{
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
 }
-.star{
-  background-color: rgb(155, 180, 180);
-  height: 70vh;
-  min-height: 100%;
-  width: 100%;
-  margin: 0;
-  border-radius: 5px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin-left: 10px;
-} 
-.About h2{
-  font-family:'Times New Roman', Times, serif ;
-  font-size: 2.6em;
-  animation: SlideInLeft 4s ease-out both;
-  @keyframes SlideInLeft{
-    from{
-      opacity: 0;
-      transform: translate(-80px);
-    }
-    to{
-      opacity: 1;
-      transform: translate(0)
-    }
-  }
+.herro p{
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+.herro button{
+  display: inline-block;
+  background: var(--white);
+  color: var(--blue-900);
+  padding: 0.8rem 1.8rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
 }
 .OurServices{
+  background: var(--blue-100);
+  margin-top: none;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+
 }
-.whyus{
+.OurServices h2{
+  margin-top: 1.5rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+.init {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  color: var(--blue-50);
+
 }
-.card2{
+
+.init h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  height: 8rem;
+}
+
+.footer{
   display: flex;
   flex-direction: column;
+  margin: 2rem 0;
+  align-items:flex-start;
+  gap: 1rem;
+  color: var(--white);
 }
-.Help{
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  padding: 20px;
-  align-items: center;
+.footer h2{
+  align-self: center;
+  margin-top: 1.5rem;
+  font-size: 1.8rem;
 }

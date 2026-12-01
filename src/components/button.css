@@ -1,0 +1,10 @@
+
+.heading{
+    width: 100px;
+    height: 30px;
+    background-color: rgb(49, 62, 65);
+    color:antiquewhite;
+    font-size: 0.8em;
+    border-radius: 10px;
+    gap: 20px;
+}
