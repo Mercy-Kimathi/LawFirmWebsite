@@ -1,5 +1,6 @@
 import "./App.css";
 import { useEffect, useRef } from 'react';
+import { useState } from "react";
 import gsap from 'gsap';
 import { Users,Scale,Home,Gavel,Briefcase,FileText } from "lucide-react";
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -11,6 +12,18 @@ import Buttton from "./components/button";
 gsap.registerPlugin(ScrollTrigger);
 
 function  App(){
+  const [form, setForm]= useState({name: "", email: "", message: ""});
+  const [submitted, setSubmitted]= useState(false);
+  
+
+  const handleChange=(e)=>{
+    setForm({...form, [e.target.name]: e.target.value})
+  }
+  const handleSubmit=(e)=>{
+    e.preventDefault()
+    setSubmitted(true)
+    setForm({name: "", email: "", message: ""})
+  }
 
   const objects=[
          {icon: Users, title:" Family Matters", text: "Support with custody,custody and inheritance"},
@@ -105,12 +118,16 @@ function  App(){
             <motion.p>
               We provide clear evidence and strong legal representation for individuals and businesses
             </motion.p>
-            <motion.button>
+            <motion.button
+            whileHover={{scale: 1.1,y: -8 }}
+            transition={{duration: 0.3, ease: "easeInOut"}}
+            >
               Book a Consultation
             </motion.button>
           </div>
       </section>
-      <section className="OurServices">
+      <section className="OurServices"
+      >
         <h2>How Can We Help You?</h2>
 
         <div style={{
@@ -152,13 +169,50 @@ function  App(){
      
       <section className="footer">
         <h2>Contact Us</h2>
+        <div className=" formcontacts">
         <div className="contacts">
           <p>📍 123 main street, Nairobi</p>
           <p> 📞 +254 7987 456 345</p>
           <p> 📩 info@LawFirm.email</p>
         </div>
-        <p>Standing By You Every Step of The Way</p>
+        <form className=" form" onSubmit={handleSubmit}>
+          <input 
+          name="name"
+          placeholder="Your name"
+          value={form.name}
+          onChange={handleChange}
+          required
+          />
+            <input
+              name="email"
+              type="email"
+              placeholder="your Email"
+              value={form.email }
+              onChange={ handleChange}
+              required
+            />
+            <textarea
+              name="message"
+              placeholder="How can we help?"
+              value={ form.message}
+              onChange={handleChange }
+              rows="5"
+              required
+            />
+            <motion.button type="Submit" className="btn"
+            whileHover={{scale: 1.1, y:-7}}
+            >
+              Send Message
+            </motion.button>
+        </form>
+          </div>
+        
       </section>
+      <section className="end">
+      <footer className="End">
+          <p>© {new Date().getFullYear()} Lugano and Lugano Advocates. All rights reserved</p>
+      </footer>
+        </section>
     </main>
     </div>
     
